@@ -18,7 +18,7 @@ function VerifyLoginOtp() {
 
     try {
         const response = await fetch(
-            "http://localhost:8080/api/verify-login-otp",
+            "https://fintrack-backend-xcm7.onrender.com/api/verify-login-otp",
             {
                 method: "POST",
 

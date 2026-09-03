@@ -1,5 +1,5 @@
 const API_BASE_URL =
-    "http://localhost:8080/api";
+    "https://fintrack-backend-xcm7.onrender.com/api";
 
 async function apiRequest(
     endpoint,
